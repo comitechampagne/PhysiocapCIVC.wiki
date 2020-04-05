@@ -23,4 +23,4 @@ cette étape consiste à générer un fichier csv contenant :
 * le WKT de la/les parcelle(s)
 ce fichier peut être converti en shp et réutilisé chaque année
 ## interpolation intra-parcellaire : 
-cette étape permet de générer des cartes intra-parcellaire sous forme d'image; les fichiers png seront disponible dans un dossier nommé 'cartes'. il faut bien choisir le rayon de l'interpolatio selon le mode d'acquisition (tous les rangs/ 1rang/2, ...)
+cette étape permet de générer des cartes intra-parcellaire sous forme d'images; les fichiers png sont disponibles dans un dossier nommé 'cartes'. il faut bien choisir le rayon de l'interpolation selon le mode d'acquisition (tous les rangs/ 1rang/2, ...)
