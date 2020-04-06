@@ -2,8 +2,8 @@
 
 Il s'agit du plugin Physiocap créé par @jhemmi(https://github.com/jhemmi/QgisPhysiocapPlugin), avec des nouvelles fonctionnalités adaptées aux besoins du Comité  Champagne CIVC:
  * un formulaire pour saisir les informations agronomiques de la parcelle à analyser
- * un fichier csv avec toutes les informations agronomiques, des moyennes de biom/diam/nbsarm
- * une carte interpolée de la parcelle sous forme d'image png. la carte est classifiée en prenant en compte les valeurs moyenne de plusieurs années en Champagne  
+ * génération d'un fichier csv avec toutes les informations agronomiques, des moyennes de biom/diam/nbsarm
+ * génération des cartes interpolées de la parcelle sous forme d'image png. la carte est classifiée en prenant en compte les valeurs moyenne de plusieurs années en Champagne  
 
 Le plugin permet de faire l'ensemble des traitements en 3 étapes:
  *  filtration des données: en utilisant un fichier contour déjà existant, ou en saisissant les informations agronomiques en utilisant le formulaire ajouté, le fichier contour dans ce cas sera généré automatiquement (cas d'une seule parcelle)
